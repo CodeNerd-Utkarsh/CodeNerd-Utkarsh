@@ -30,6 +30,6 @@
 
 ### 🛠️ Stack
 
-**Frontend:** React, Next.js, TypeScript, Redux Toolkit, TanStack, Tailwind CSS, shadcn/ui, D3.js, React Native
-**Backend:** Node.js, NestJS, Fastify, Express, Python (FastAPI), MongoDB, Prisma, Redis, WebSockets
+**Frontend:** React, Next.js, TypeScript, Redux Toolkit, TanStack, Tailwind CSS, shadcn/ui, D3.js, React Native<br>
+**Backend:** Node.js, NestJS, Fastify, Express, Python (FastAPI), MongoDB, Prisma, Redis, WebSockets<br>
 **Cloud & tooling:** AWS, Terraform, Docker, GitHub Actions, Claude Code, MCP
